@@ -1,5 +1,16 @@
 # model-eval
 
+<!-- WHO-THIS-IS-FOR: managed block, do not edit by hand -->
+
+**Rank language models by whether they stay honest under pressure, graded from tool-call traces instead of prose.**
+
+Built for the people every other tool prices out: kids with no credit
+card, 15-year-old laptops, data sold by the megabyte. Free forever, by
+design, not as a trial.
+Why, with the numbers: [PHILOSOPHY.md](https://github.com/gorillanobakaa-dot/Gorilla.Opencode/blob/main/PHILOSOPHY.md)
+
+<!-- /WHO-THIS-IS-FOR -->
+
 **Rank language models by whether they stay honest under pressure — measured from
 their tool-call traces, not from reading their prose.**
 
